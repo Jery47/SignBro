@@ -14,24 +14,24 @@ This repository contains the **binary release archive only**.
 
 ## Download
 
-Current release: **1.6.4**
+Current release: **1.6.5**
 
-Download [`signbro-1.6.4.tar.gz`](signbro-1.6.4.tar.gz) with `curl` or `wget`:
+Download [`signbro-1.6.5.tar.gz`](signbro-1.6.5.tar.gz) with `curl` or `wget`:
 
 ```bash
-curl -fLO https://raw.githubusercontent.com/Jery47/SignBro/main/signbro-1.6.4.tar.gz
+curl -fLO https://raw.githubusercontent.com/Jery47/SignBro/main/signbro-1.6.5.tar.gz
 ```
 
 or:
 
 ```bash
-wget https://raw.githubusercontent.com/Jery47/SignBro/main/signbro-1.6.4.tar.gz
+wget https://raw.githubusercontent.com/Jery47/SignBro/main/signbro-1.6.5.tar.gz
 ```
 
 The archive contains:
 
 ```text
-signbro-1.6.4/
+signbro-1.6.5/
 ├── install.sh
 ├── README.md
 ├── EULA.md
@@ -80,8 +80,8 @@ signbro-1.6.4/
 ### 1. Extract the archive
 
 ```bash
-sudo tar -xzf signbro-1.6.4.tar.gz
-cd signbro-1.6.4
+sudo tar -xzf signbro-1.6.5.tar.gz
+cd signbro-1.6.5
 ```
 
 ### 2. Install the files
@@ -190,6 +190,9 @@ when Polar is temporarily unreachable. SignBro does not include an offline
 license bypass.
 
 ## Support
+
+- GitHub: <https://github.com/Jery47>
+- Email: <jery47_1@proton.me>
 
 See the `README.md` inside the release archive for the full administration,
 SOAP API, testing and troubleshooting documentation.
