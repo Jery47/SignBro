@@ -45,6 +45,28 @@ signbro-1.6.4/
     └── signbro_admin/
 ```
 
+## Screenshots
+
+### Admin console
+
+![SignBro admin interface](images/interface_admin.png)
+
+### Classic web client — user without signature permissions
+
+![Classic web client for a user without signature permissions](images/interface_classic_user.png)
+
+### Web client — signature manager with permissions
+
+![Signature manager in the web client](images/interface_super_user_1.png)
+
+### Signature template editor
+
+![Signature template editor](images/interface_super_user_2.png)
+
+### Zimlet location for users
+
+![SignBro zimlet location in the web client](images/location_for_user.png)
+
 ## Requirements
 
 - Zimbra 10 with the **Classic** web client and admin console.
