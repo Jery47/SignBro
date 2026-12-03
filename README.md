@@ -12,39 +12,6 @@ to appending the template in the Classic web client.
 
 This repository contains the **binary release archive only**.
 
-## Download
-
-Current release: **1.6.5**
-
-Download [`signbro-1.6.5.tar.gz`](signbro-1.6.5.tar.gz) with `curl` or `wget`:
-
-```bash
-curl -fLO https://raw.githubusercontent.com/Jery47/SignBro/main/signbro-1.6.5.tar.gz
-```
-
-or:
-
-```bash
-wget https://raw.githubusercontent.com/Jery47/SignBro/main/signbro-1.6.5.tar.gz
-```
-
-The archive contains:
-
-```text
-signbro-1.6.5/
-├── install.sh
-├── README.md
-├── EULA.md
-├── VERSION
-├── conf/signbro.properties
-├── extension/SignBro/
-│   ├── dist/SignBro.jar
-│   └── polar.properties
-└── zimlets/
-    ├── signbro_ui/
-    └── signbro_admin/
-```
-
 ## Screenshots
 
 ### Admin console
@@ -75,32 +42,37 @@ signbro-1.6.5/
 - A valid SignBro license. A 7-day test license is available without a credit
   card: <https://buy.polar.sh/polar_cl_4rResq2wRuKBSzKrdiO2TMGJ9cSmFHGAgW5IG0bpSdZ>
 
-## Install on a new server
+## Installing
 
-### 1. Extract the archive
+Use the automated installer with `wget`:
 
 ```bash
-sudo tar -xzf signbro-1.6.5.tar.gz
-cd signbro-1.6.5
+wget https://raw.githubusercontent.com/Jery47/SignBro/main/signbro-1.6.5.tar.gz -O /tmp/signbro-1.6.5.tar.gz
+tar -xzf /tmp/signbro-1.6.5.tar.gz -C /tmp
+chmod +x /tmp/signbro-1.6.5/install.sh
+sudo /tmp/signbro-1.6.5/install.sh
 ```
 
-### 2. Install the files
+Or with `curl`:
 
 ```bash
-sudo ./install.sh
+curl -fL https://raw.githubusercontent.com/Jery47/SignBro/main/signbro-1.6.5.tar.gz -o /tmp/signbro-1.6.5.tar.gz
+tar -xzf /tmp/signbro-1.6.5.tar.gz -C /tmp
+chmod +x /tmp/signbro-1.6.5/install.sh
+sudo /tmp/signbro-1.6.5/install.sh
 ```
 
 The installer only installs files and LDAP zimlet entries. It does **not**
 restart Zimbra, enable the zimlets, or grant them to a COS.
 
-### 3. Restart Zimbra
+### 1. Restart Zimbra
 
 ```bash
 su - zimbra -c "zmprov fc all"
 su - zimbra -c "zmmailboxdctl restart"
 ```
 
-### 4. Enable and grant the zimlets
+### 2. Enable and grant the zimlets
 
 Run as the `zimbra` user. Replace `<cos>` with the target Class of Service, for
 example `default`:
@@ -118,7 +90,7 @@ exit
 The admin zimlet can also be granted from the admin console:
 **Configuration > Class of Service > <cos> > Zimlets**.
 
-### 5. Activate the license
+### 3. Activate the license
 
 1. Open the admin console.
 2. Go to **Tools and Migration > SignBro**.
@@ -127,7 +99,7 @@ The admin zimlet can also be granted from the admin console:
 
 Data panels stay hidden until a valid license is active.
 
-### 6. Verify the installation
+### 4. Verify the installation
 
 - In the admin console, **Tools and Migration > SignBro** lists Templates,
   Policies and Permissions.
