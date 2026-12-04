@@ -44,6 +44,8 @@ This repository contains the **binary release archive only**.
 
 ## Installing
 
+### 1. Download and install
+
 Use the automated installer with `wget`:
 
 ```bash
@@ -65,14 +67,14 @@ sudo /tmp/signbro-1.6.5/install.sh
 The installer only installs files and LDAP zimlet entries. It does **not**
 restart Zimbra, enable the zimlets, or grant them to a COS.
 
-### 1. Restart Zimbra
+### 2. Restart Zimbra
 
 ```bash
 su - zimbra -c "zmprov fc all"
 su - zimbra -c "zmmailboxdctl restart"
 ```
 
-### 2. Enable and grant the zimlets
+### 3. Enable and grant the zimlets
 
 Run as the `zimbra` user. Replace `<cos>` with the target Class of Service, for
 example `default`:
@@ -90,7 +92,7 @@ exit
 The admin zimlet can also be granted from the admin console:
 **Configuration > Class of Service > <cos> > Zimlets**.
 
-### 3. Activate the license
+### 4. Activate the license
 
 1. Open the admin console.
 2. Go to **Tools and Migration > SignBro**.
@@ -99,7 +101,7 @@ The admin zimlet can also be granted from the admin console:
 
 Data panels stay hidden until a valid license is active.
 
-### 4. Verify the installation
+### 5. Verify the installation
 
 - In the admin console, **Tools and Migration > SignBro** lists Templates,
   Policies and Permissions.
@@ -135,21 +137,6 @@ state:
 ```bash
 sudo ./install.sh -u --purge
 ```
-
-## Data and configuration
-
-```text
-/opt/zimbra/conf/signbro/
-├── signbro.properties       # optional global settings
-├── license.properties       # signed local license state
-├── templates/               # HTML templates and metadata
-├── policies/                # targeting policies
-├── permissions/             # per-user permission flags
-└── applied/                 # native signature application state
-```
-
-The directory is `700`, files are `600`, owned by `zimbra`. Data is preserved
-by normal upgrade and uninstall.
 
 ## License
 
