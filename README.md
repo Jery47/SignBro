@@ -10,7 +10,9 @@ named **SignBro**. If native application is not possible (signatures disabled,
 template over Zimbra's size limit, no free signature slot), SignBro falls back
 to appending the template in the Classic web client.
 
-This repository contains the **binary release archive only**.
+This repository contains the **binary release archive only**. In the Classic web
+client, SignBro is available as a full-page tab alongside Mail, Contacts, Tasks
+and Briefcase.
 
 ## Screenshots
 
@@ -49,19 +51,19 @@ This repository contains the **binary release archive only**.
 Use the automated installer with `wget`:
 
 ```bash
-wget https://raw.githubusercontent.com/Jery47/SignBro/main/signbro-1.6.5.tar.gz -O /tmp/signbro-1.6.5.tar.gz
-tar -xzf /tmp/signbro-1.6.5.tar.gz -C /tmp
-chmod +x /tmp/signbro-1.6.5/install.sh
-sudo /tmp/signbro-1.6.5/install.sh
+wget https://raw.githubusercontent.com/Jery47/SignBro/main/signbro-1.7.0.tar.gz -O /tmp/signbro-1.7.0.tar.gz
+tar -xzf /tmp/signbro-1.7.0.tar.gz -C /tmp
+chmod +x /tmp/signbro-1.7.0/install.sh
+sudo /tmp/signbro-1.7.0/install.sh
 ```
 
 Or with `curl`:
 
 ```bash
-curl -fL https://raw.githubusercontent.com/Jery47/SignBro/main/signbro-1.6.5.tar.gz -o /tmp/signbro-1.6.5.tar.gz
-tar -xzf /tmp/signbro-1.6.5.tar.gz -C /tmp
-chmod +x /tmp/signbro-1.6.5/install.sh
-sudo /tmp/signbro-1.6.5/install.sh
+curl -fL https://raw.githubusercontent.com/Jery47/SignBro/main/signbro-1.7.0.tar.gz -o /tmp/signbro-1.7.0.tar.gz
+tar -xzf /tmp/signbro-1.7.0.tar.gz -C /tmp
+chmod +x /tmp/signbro-1.7.0/install.sh
+sudo /tmp/signbro-1.7.0/install.sh
 ```
 
 The installer only installs files and LDAP zimlet entries. It does **not**
