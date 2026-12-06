@@ -51,7 +51,7 @@ Signatures, for users listed in the admin Permissions panel.
 Use the automated installer with `wget`:
 
 ```bash
-wget https://raw.githubusercontent.com/Jery47/SignBro/main/signbro-1.9.3.tar.gz -O /tmp/signbro-1.9.3.tar.gz
+wget https://github.com/Jery47/SignBro/raw/refs/heads/main/signbro-1.9.3.tar.gz -O /tmp/signbro-1.9.3.tar.gz
 tar -xzf /tmp/signbro-1.9.3.tar.gz -C /tmp
 chmod +x /tmp/signbro-1.9.3/install.sh
 sudo /tmp/signbro-1.9.3/install.sh
@@ -60,7 +60,7 @@ sudo /tmp/signbro-1.9.3/install.sh
 Or with `curl`:
 
 ```bash
-curl -fL https://raw.githubusercontent.com/Jery47/SignBro/main/signbro-1.9.3.tar.gz -o /tmp/signbro-1.9.3.tar.gz
+curl -fL https://github.com/Jery47/SignBro/raw/refs/heads/main/signbro-1.9.3.tar.gz -o /tmp/signbro-1.9.3.tar.gz
 tar -xzf /tmp/signbro-1.9.3.tar.gz -C /tmp
 chmod +x /tmp/signbro-1.9.3/install.sh
 sudo /tmp/signbro-1.9.3/install.sh
