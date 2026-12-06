@@ -12,7 +12,7 @@ to appending the template in the Classic web client.
 
 This repository contains the **binary release archive only**. In the Classic web
 client, SignBro is available under **Preferences > SignBro**, just after
-Signatures.
+Signatures, for users listed in the admin Permissions panel.
 
 ## Screenshots
 
@@ -51,19 +51,19 @@ Signatures.
 Use the automated installer with `wget`:
 
 ```bash
-wget https://raw.githubusercontent.com/Jery47/SignBro/main/signbro-1.9.0.tar.gz -O /tmp/signbro-1.9.0.tar.gz
-tar -xzf /tmp/signbro-1.9.0.tar.gz -C /tmp
-chmod +x /tmp/signbro-1.9.0/install.sh
-sudo /tmp/signbro-1.9.0/install.sh
+wget https://raw.githubusercontent.com/Jery47/SignBro/main/signbro-1.9.1.tar.gz -O /tmp/signbro-1.9.1.tar.gz
+tar -xzf /tmp/signbro-1.9.1.tar.gz -C /tmp
+chmod +x /tmp/signbro-1.9.1/install.sh
+sudo /tmp/signbro-1.9.1/install.sh
 ```
 
 Or with `curl`:
 
 ```bash
-curl -fL https://raw.githubusercontent.com/Jery47/SignBro/main/signbro-1.9.0.tar.gz -o /tmp/signbro-1.9.0.tar.gz
-tar -xzf /tmp/signbro-1.9.0.tar.gz -C /tmp
-chmod +x /tmp/signbro-1.9.0/install.sh
-sudo /tmp/signbro-1.9.0/install.sh
+curl -fL https://raw.githubusercontent.com/Jery47/SignBro/main/signbro-1.9.1.tar.gz -o /tmp/signbro-1.9.1.tar.gz
+tar -xzf /tmp/signbro-1.9.1.tar.gz -C /tmp
+chmod +x /tmp/signbro-1.9.1/install.sh
+sudo /tmp/signbro-1.9.1/install.sh
 ```
 
 The installer only installs files and LDAP zimlet entries. It does **not**
