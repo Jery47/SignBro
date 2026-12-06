@@ -51,19 +51,19 @@ Signatures, for users listed in the admin Permissions panel.
 Use the automated installer with `wget`:
 
 ```bash
-wget https://raw.githubusercontent.com/Jery47/SignBro/main/signbro-1.9.1.tar.gz -O /tmp/signbro-1.9.1.tar.gz
-tar -xzf /tmp/signbro-1.9.1.tar.gz -C /tmp
-chmod +x /tmp/signbro-1.9.1/install.sh
-sudo /tmp/signbro-1.9.1/install.sh
+wget https://raw.githubusercontent.com/Jery47/SignBro/main/signbro-1.9.2.tar.gz -O /tmp/signbro-1.9.2.tar.gz
+tar -xzf /tmp/signbro-1.9.2.tar.gz -C /tmp
+chmod +x /tmp/signbro-1.9.2/install.sh
+sudo /tmp/signbro-1.9.2/install.sh
 ```
 
 Or with `curl`:
 
 ```bash
-curl -fL https://raw.githubusercontent.com/Jery47/SignBro/main/signbro-1.9.1.tar.gz -o /tmp/signbro-1.9.1.tar.gz
-tar -xzf /tmp/signbro-1.9.1.tar.gz -C /tmp
-chmod +x /tmp/signbro-1.9.1/install.sh
-sudo /tmp/signbro-1.9.1/install.sh
+curl -fL https://raw.githubusercontent.com/Jery47/SignBro/main/signbro-1.9.2.tar.gz -o /tmp/signbro-1.9.2.tar.gz
+tar -xzf /tmp/signbro-1.9.2.tar.gz -C /tmp
+chmod +x /tmp/signbro-1.9.2/install.sh
+sudo /tmp/signbro-1.9.2/install.sh
 ```
 
 The installer only installs files and LDAP zimlet entries. It does **not**
