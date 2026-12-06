@@ -20,13 +20,13 @@ Signatures, for users listed in the admin Permissions panel.
 
 ![SignBro admin interface](images/interface_admin.png)
 
-### Classic web client — user without signature permissions
+### Classic web client — SignBro preferences
 
-![Classic web client for a user without signature permissions](images/interface_classic_user.png)
+![SignBro preferences page](images/interface_classic_user.png)
 
-### Web client — signature manager with permissions
+### Web client — signature policy editor
 
-![Signature manager in the web client](images/interface_super_user_1.png)
+![Signature policy editor in the web client](images/interface_super_user_1.png)
 
 ### Signature template editor
 
@@ -51,19 +51,19 @@ Signatures, for users listed in the admin Permissions panel.
 Use the automated installer with `wget`:
 
 ```bash
-wget https://raw.githubusercontent.com/Jery47/SignBro/main/signbro-1.9.2.tar.gz -O /tmp/signbro-1.9.2.tar.gz
-tar -xzf /tmp/signbro-1.9.2.tar.gz -C /tmp
-chmod +x /tmp/signbro-1.9.2/install.sh
-sudo /tmp/signbro-1.9.2/install.sh
+wget https://raw.githubusercontent.com/Jery47/SignBro/main/signbro-1.9.3.tar.gz -O /tmp/signbro-1.9.3.tar.gz
+tar -xzf /tmp/signbro-1.9.3.tar.gz -C /tmp
+chmod +x /tmp/signbro-1.9.3/install.sh
+sudo /tmp/signbro-1.9.3/install.sh
 ```
 
 Or with `curl`:
 
 ```bash
-curl -fL https://raw.githubusercontent.com/Jery47/SignBro/main/signbro-1.9.2.tar.gz -o /tmp/signbro-1.9.2.tar.gz
-tar -xzf /tmp/signbro-1.9.2.tar.gz -C /tmp
-chmod +x /tmp/signbro-1.9.2/install.sh
-sudo /tmp/signbro-1.9.2/install.sh
+curl -fL https://raw.githubusercontent.com/Jery47/SignBro/main/signbro-1.9.3.tar.gz -o /tmp/signbro-1.9.3.tar.gz
+tar -xzf /tmp/signbro-1.9.3.tar.gz -C /tmp
+chmod +x /tmp/signbro-1.9.3/install.sh
+sudo /tmp/signbro-1.9.3/install.sh
 ```
 
 The installer only installs files and LDAP zimlet entries. It does **not**
