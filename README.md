@@ -12,7 +12,9 @@ to appending the template in the Classic web client.
 
 This repository contains the **binary release archive only**. In the Classic web
 client, SignBro is available under **Preferences > SignBro**, just after
-Signatures, for users listed in the admin Permissions panel.
+Signatures, for users listed in the admin Permissions panel. A user with the
+`viewUserSignatures` permission also gets a read-only **Viewer** to check
+another account's signature for a chosen date, including a future date.
 
 ## Screenshots
 
@@ -23,6 +25,10 @@ Signatures, for users listed in the admin Permissions panel.
 ### Classic web client — SignBro preferences
 
 ![SignBro preferences page](images/interface_classic_user.png)
+
+### Viewer for another account
+
+![Signature viewer for another account and a future date](images/interface_viewer.png)
 
 ### Web client — signature policy editor
 
@@ -51,19 +57,19 @@ Signatures, for users listed in the admin Permissions panel.
 Use the automated installer with `wget`:
 
 ```bash
-wget https://github.com/Jery47/SignBro/releases/download/v1.9.3/signbro-1.9.3.tar.gz -O /tmp/signbro-1.9.3.tar.gz
-tar -xzf /tmp/signbro-1.9.3.tar.gz -C /tmp
-chmod +x /tmp/signbro-1.9.3/install.sh
-sudo /tmp/signbro-1.9.3/install.sh
+wget https://github.com/Jery47/SignBro/releases/download/v1.9.4/signbro-1.9.4.tar.gz -O /tmp/signbro-1.9.4.tar.gz
+tar -xzf /tmp/signbro-1.9.4.tar.gz -C /tmp
+chmod +x /tmp/signbro-1.9.4/install.sh
+sudo /tmp/signbro-1.9.4/install.sh
 ```
 
 Or with `curl`:
 
 ```bash
-curl -fL https://github.com/Jery47/SignBro/releases/download/v1.9.3/signbro-1.9.3.tar.gz -o /tmp/signbro-1.9.3.tar.gz
-tar -xzf /tmp/signbro-1.9.3.tar.gz -C /tmp
-chmod +x /tmp/signbro-1.9.3/install.sh
-sudo /tmp/signbro-1.9.3/install.sh
+curl -fL https://github.com/Jery47/SignBro/releases/download/v1.9.4/signbro-1.9.4.tar.gz -o /tmp/signbro-1.9.4.tar.gz
+tar -xzf /tmp/signbro-1.9.4.tar.gz -C /tmp
+chmod +x /tmp/signbro-1.9.4/install.sh
+sudo /tmp/signbro-1.9.4/install.sh
 ```
 
 The installer only installs files and LDAP zimlet entries. It does **not**
